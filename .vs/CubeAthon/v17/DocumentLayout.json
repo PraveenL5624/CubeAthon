@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\s115403\\source\\repos\\Projectss\\CubeAthon\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4D498F83-B768-46EE-69E5-AEDE4FCC3FFB}|Assembly-CSharp.csproj|c:\\users\\s115403\\source\\repos\\projectss\\cubeathon\\assets\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D498F83-B768-46EE-69E5-AEDE4FCC3FFB}|Assembly-CSharp.csproj|solutionrelative:assets\\playermovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D498F83-B768-46EE-69E5-AEDE4FCC3FFB}|Assembly-CSharp.csproj|c:\\users\\s115403\\source\\repos\\projectss\\cubeathon\\assets\\playercollision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D498F83-B768-46EE-69E5-AEDE4FCC3FFB}|Assembly-CSharp.csproj|solutionrelative:assets\\playercollision.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4D498F83-B768-46EE-69E5-AEDE4FCC3FFB}|Assembly-CSharp.csproj|C:\\Users\\s115403\\source\\repos\\Projectss\\CubeAthon\\assets\\followplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4D498F83-B768-46EE-69E5-AEDE4FCC3FFB}|Assembly-CSharp.csproj|solutionrelative:assets\\followplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PlayerCollision.cs",
+              "DocumentMoniker": "C:\\Users\\s115403\\source\\repos\\Projectss\\CubeAthon\\Assets\\PlayerCollision.cs",
+              "RelativeDocumentMoniker": "Assets\\PlayerCollision.cs",
+              "ToolTip": "C:\\Users\\s115403\\source\\repos\\Projectss\\CubeAthon\\Assets\\PlayerCollision.cs",
+              "RelativeToolTip": "Assets\\PlayerCollision.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T17:27:08.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FollowPlayer.cs",
+              "DocumentMoniker": "C:\\Users\\s115403\\source\\repos\\Projectss\\CubeAthon\\Assets\\FollowPlayer.cs",
+              "RelativeDocumentMoniker": "Assets\\FollowPlayer.cs",
+              "ToolTip": "C:\\Users\\s115403\\source\\repos\\Projectss\\CubeAthon\\Assets\\FollowPlayer.cs",
+              "RelativeToolTip": "Assets\\FollowPlayer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T17:16:34.803Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PlayerMovement.cs",
+              "DocumentMoniker": "C:\\Users\\s115403\\source\\repos\\Projectss\\CubeAthon\\Assets\\PlayerMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\PlayerMovement.cs",
+              "ToolTip": "C:\\Users\\s115403\\source\\repos\\Projectss\\CubeAthon\\Assets\\PlayerMovement.cs",
+              "RelativeToolTip": "Assets\\PlayerMovement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T17:01:50.933Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
